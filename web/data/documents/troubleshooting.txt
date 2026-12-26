@@ -1,0 +1,26 @@
+DEMONSTRATION DOCUMENT — NOT A MANUFACTURER-APPROVED PROCEDURE
+Title: Equipment Troubleshooting Guide (Demo Reference)
+
+1. Overview
+This demonstration troubleshooting guide summarizes common mechanical symptoms, probable causes, and initial inspection actions for conveyor and rotating plant equipment.
+
+2. Unusual Vibration
+Unusual vibration in conveyors, fans, or drive units is typically caused by:
+- Worn, dry, or damaged bearings in pulleys, idlers, or motor housings.
+- Misaligned couplings, drive belts, or shafts between the motor and gearbox.
+- Imbalanced rotating parts caused by material buildup on fan blades, pulleys, or rollers.
+- Loose mounting bolts, structural fasteners, or baseplate anchors.
+- Damaged or seized idler rollers creating rhythmic thumping as the belt passes over them.
+Initial action: Safely shut down and isolate the machine, inspect mounting fasteners, check for debris buildup, and manually spin suspect rollers or bearings to feel for roughness.
+
+3. Overheating Symptoms
+Overheating in drive motors, gearboxes, or bearings may result from:
+- Blocked cooling vents, dust-covered motor fins, or failed cooling fans restricting airflow.
+- Insufficient or degraded lubrication in bearings or gearboxes.
+- Excessive friction from belt slippage, seized rollers, or over-tightened drive belts.
+- Mechanical overload caused by jammed material or misaligned components.
+Initial action: Stop the equipment safely, allow hot surfaces to cool before touching, clear external dust or obstructions from cooling paths, and inspect lubrication and belt/roller friction points.
+
+4. Belt Drift and Edge Wear
+- Cause: Uneven roller alignment, material buildup on return rollers, off-center loading, or uneven take-up tension.
+- Initial action: Clean debris from pulleys and rollers, verify loading chute alignment, and adjust idler alignment incrementally.

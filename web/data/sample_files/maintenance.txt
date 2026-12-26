@@ -1,0 +1,16 @@
+DEMO MAINTENANCE LOG - LINE A CONVEYOR & PACKAGING UNIT
+=============================================================
+Note: This is a demonstration maintenance file for testing MCP file-reading tools.
+
+1. Shift Handover Summary:
+   - Conveyor Belt A-01 showed minor tracking drift near the tail pulley during the morning run.
+   - Packaging Sealer PS-04 heater block temperature remained stable after thermal paste replacement.
+   - Hydraulic Press HP-02 pressure gauge was calibrated and verified within normal operating band.
+
+2. Pending Observations:
+   - Schedule bearing lubrication check on Exhaust Fan EF-03 during the next planned stop.
+   - Inspect drive belt tension on Main Conveyor CV-01 before weekend production batch.
+   - Verify emergency stop pull-cord switch response on Assembly Line 2.
+
+3. Standard Reminder:
+   - Always apply Lockout/Tagout (LOTO) before opening guards or performing mechanical adjustments.

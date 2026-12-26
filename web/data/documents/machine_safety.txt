@@ -1,0 +1,20 @@
+DEMONSTRATION DOCUMENT — NOT A MANUFACTURER-APPROVED PROCEDURE
+Title: Machine Safety Instructions (Demo Reference)
+
+1. General Safety Notice
+This is a demonstration safety reference for training and RAG system evaluation. It does not replace certified plant safety standards or manufacturer instructions.
+
+2. Pre-Repair and Safe Shutdown Procedure
+Before performing any repairs, cleaning, belt tension adjustments, or component replacements on industrial machinery:
+- Notify nearby operators and the shift supervisor that the equipment is being taken offline.
+- Stop the machine using the standard operational stop control (do not rely on an emergency stop button as a primary isolation device).
+- Disconnect and isolate all energy sources, including electrical power, pneumatic air lines, and hydraulic pressure.
+- Apply Lockout/Tagout (LOTO) locks and personal identification tags to each energy-isolation point.
+- Verify zero-energy state by attempting a normal start test and confirming no residual motion, stored spring tension, or trapped pressure remains.
+- Wait for rotating components, pulleys, and fans to come to a complete standstill before removing any protective guards.
+
+3. Personal Protective Equipment (PPE) and Guarding
+- Wear required safety glasses, protective footwear, and close-fitting work clothing around moving machinery.
+- Tie back long hair and remove loose jewelry, watches, or gloves that could be caught in pinch points when working near rotating equipment.
+- Never bypass, disable, or operate equipment with machine guards, interlocks, or emergency pull-cords removed.
+- Reinstall and secure all guards before removing LOTO devices and returning the machine to service.

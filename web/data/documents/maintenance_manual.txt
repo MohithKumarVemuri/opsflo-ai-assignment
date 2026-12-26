@@ -1,0 +1,29 @@
+DEMONSTRATION DOCUMENT — NOT A MANUFACTURER-APPROVED PROCEDURE
+Title: Conveyor Belt Maintenance Manual (Demo Reference)
+
+1. Purpose and Scope
+This demonstration manual provides general operational guidance for routine conveyor belt care, visual inspection, belt tension checks, and roller alignment in an industrial facility. Always follow your site-specific OEM manual and certified safety procedures in real operations.
+
+2. Conveyor Belt Inspection Procedure
+To inspect a conveyor belt safely and consistently:
+- Perform a visual walkdown along both the carry side and return side of the belt before starting a shift.
+- Look for surface cracks, frayed edges, gouges, splice separation, or material buildup on the belt and pulleys.
+- Listen for squealing, scraping, or knocking noises that may indicate seized rollers or belt rubbing against the frame.
+- Check that skirtboards, scrapers, and belt cleaners make even contact without excessive drag.
+- Verify that all safety guards and emergency pull-cord switches are intact and unobstructed.
+
+3. Checking Belt Tension
+Belt tension should be checked only after the conveyor is stopped and isolated, or using approved non-contact inspection methods:
+- Inspect the belt for visible sagging between idler rollers, which can indicate insufficient tension.
+- Check the drive pulley area for signs of belt slippage, glazing, or rubber dust accumulation.
+- Verify the take-up assembly (screw or gravity take-up) moves freely and is not jammed with debris.
+- Avoid over-tensioning the belt, as excessive tension places unnecessary stress on splices, bearings, and drive shafts.
+- Adjust tension incrementally in small, even turns on both sides of the take-up unit, then re-verify belt tracking during a controlled test run.
+
+4. Roller Alignment and Belt Tracking
+Proper roller alignment keeps the conveyor belt centered and prevents premature edge wear:
+- Confirm that head, tail, and snub pulleys are square to the conveyor frame and level.
+- Inspect carry and return idlers to ensure they rotate freely and are perpendicular to the belt centerline.
+- If the belt drifts consistently to one side, inspect the rollers just upstream of the drift point for buildup or misalignment.
+- Adjust idler brackets gradually while observing belt travel; make small corrections and allow the belt to complete several revolutions before making further adjustments.
+- Remove any compacted debris from roller surfaces before adjusting alignment, as buildup can mimic misalignment.
