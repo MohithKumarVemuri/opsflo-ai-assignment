@@ -1,0 +1,60 @@
+========================================================================
+Question         : How do I inspect a conveyor belt?
+Answer Status    : answered
+Retrieval Status : retrieved_relevant
+LLM / Embedding  : gemini-2.5-flash | sentence-transformers/all-MiniLM-L6-v2
+------------------------------------------------------------------------
+Generated Answer:
+Mocked Gemini grounded answer: Perform a visual walkdown along both the carry side and return side of the belt before starting a shift, check for cracks, frayed edges, gouges, or splice separation, and listen for squealing or scraping noises.
+
+Sources: maintenance_manual.txt, preventive_maintenance.txt
+------------------------------------------------------------------------
+Retrieved Chunks (3):
+
+  [1] Source: maintenance_manual.txt | Chunk ID: maintenance_manual_1_309d6d689a4e | Cosine Distance: 0.1766 | Cosine Similarity: 0.8234
+      Text: 2. Conveyor Belt Inspection Procedure
+To inspect a conveyor belt safely and consistently:
+- Perform a visual walkdown along both the carry side and return side of the belt before starting a shift.
+- Look for surface cracks, frayed edges, gouges, splice separation, or material buildup on the belt and pulleys.
+- Listen for squealing, scraping, or knocking noises that may indicate seized rollers or belt rubbing against the frame.
+
+  [2] Source: maintenance_manual.txt | Chunk ID: maintenance_manual_3_ab401d84294e | Cosine Distance: 0.3273 | Cosine Similarity: 0.6727
+      Text: 3. Checking Belt Tension
+Belt tension should be checked only after the conveyor is stopped and isolated, or using approved non-contact inspection methods:
+- Inspect the belt for visible sagging between idler rollers, which can indicate insufficient tension.
+- Check the drive pulley area for signs of belt slippage, glazing, or rubber dust accumulation.
+- Verify the take-up assembly (screw or gravity take-up) moves freely and is not jammed with debris.
+
+  [3] Source: preventive_maintenance.txt | Chunk ID: preventive_maintenance_3_5e7cdae660b0 | Cosine Distance: 0.3693 | Cosine Similarity: 0.6307
+      Text: 4. Monthly Inspections
+- Inspect bearing housings, seals, and lubrication points for leaks, dryness, or overheating marks.
+- Check structural mounting bolts, motor base fasteners, and coupling alignment.
+- Inspect belt splices and edges for early signs of separation or fraying.
+========================================================================
+========================================================================
+Question         : Who invented the telephone?
+Answer Status    : unsupported
+Retrieval Status : retrieved_relevant
+LLM / Embedding  : gemini-2.5-flash | sentence-transformers/all-MiniLM-L6-v2
+------------------------------------------------------------------------
+Generated Answer:
+Sufficient information is not available in the maintenance knowledge base.
+------------------------------------------------------------------------
+Retrieved Chunks (3):
+
+  [1] Source: machine_safety.txt | Chunk ID: machine_safety_1_c649fd33b4ce | Cosine Distance: 0.8983 | Cosine Similarity: 0.1017
+      Text: 2. Pre-Repair and Safe Shutdown Procedure
+Before performing any repairs, cleaning, belt tension adjustments, or component replacements on industrial machinery:
+- Notify nearby operators and the shift supervisor that the equipment is being taken offline.
+- Stop the machine using the standard operational stop control (do not rely on an emergency stop button as a primary isolation device).
+
+  [2] Source: machine_safety.txt | Chunk ID: machine_safety_3_41e338e3056c | Cosine Distance: 0.9144 | Cosine Similarity: 0.0856
+      Text: 3. Personal Protective Equipment (PPE) and Guarding
+- Wear required safety glasses, protective footwear, and close-fitting work clothing around moving machinery.
+- Tie back long hair and remove loose jewelry, watches, or gloves that could be caught in pinch points when working near rotating equipment.
+- Never bypass, disable, or operate equipment with machine guards, interlocks, or emergency pull-cords removed.
+
+  [3] Source: maintenance_manual.txt | Chunk ID: maintenance_manual_2_46363be33fb9 | Cosine Distance: 0.9421 | Cosine Similarity: 0.0579
+      Text: - Check that skirtboards, scrapers, and belt cleaners make even contact without excessive drag.
+- Verify that all safety guards and emergency pull-cord switches are intact and unobstructed.
+========================================================================

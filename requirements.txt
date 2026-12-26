@@ -1,0 +1,2 @@
+-r task-2-mcp-tool-integration/requirements.txt
+-r task-4-rag-assistant/requirements.txt

@@ -1,0 +1,30 @@
+# Environment variables
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Task 2 generated SQLite DB (can be re-seeded via database/seed_database.py)
+task-2-mcp-tool-integration/database/*.db
+task-2-mcp-tool-integration/database/*.sqlite*
+
+# Task 4 generated vector DB & runtime logs
+task-4-rag-assistant/vector_db/*
+!task-4-rag-assistant/vector_db/.gitkeep
+task-4-rag-assistant/logs/*.jsonl
+!task-4-rag-assistant/logs/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+DEMONSTRATION DOCUMENT — NOT A MANUFACTURER-APPROVED PROCEDURE
+Title: Preventive Maintenance Schedule (Demo Reference)
+
+1. Schedule Disclaimer
+This is a demonstration preventive maintenance schedule. Actual inspection intervals must be determined by equipment OEM documentation and operating conditions.
+
+2. Daily Checks (Every Shift)
+- Perform a visual walkdown of conveyor belts, guards, and emergency stop pull-cords.
+- Listen for unusual vibration, squealing, or scraping noises during operation.
+- Check for material spillage or buildup around transfer points and tail pulleys.
+
+3. Weekly Inspections
+- Inspect belt tension, take-up travel, and signs of belt slippage at the drive pulley.
+- Check roller alignment and verify that carry and return idlers rotate freely without wobble.
+- Clear dust and debris from motor cooling fins, vents, and gearbox breathers.
+
+4. Monthly Inspections
+- Inspect bearing housings, seals, and lubrication points for leaks, dryness, or overheating marks.
+- Check structural mounting bolts, motor base fasteners, and coupling alignment.
+- Inspect belt splices and edges for early signs of separation or fraying.

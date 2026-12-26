@@ -1,0 +1,95 @@
+{
+  "answer": "Mocked Gemini synthesis: 5 hours at ₹2,000/hr = ₹10,000.00; 5 high-priority records retrieved via MCP.",
+  "model": "gemini-2.5-flash",
+  "rounds": 3,
+  "tool_executions": [
+    {
+      "round": 1,
+      "tool": "calculate_downtime",
+      "arguments": {
+        "hours": 5,
+        "cost_per_hour": 2000
+      },
+      "result": {
+        "status": "success",
+        "hours": 5.0,
+        "cost_per_hour": 2000.0,
+        "currency": "INR",
+        "currency_symbol": "₹",
+        "unit_context": "hours * INR/hour",
+        "total_cost": 10000.0,
+        "formatted_total": "₹10,000.00"
+      }
+    },
+    {
+      "round": 2,
+      "tool": "query_maintenance_records",
+      "arguments": {
+        "priority": "High"
+      },
+      "result": {
+        "status": "success",
+        "filters": {
+          "priority": "High",
+          "status": null,
+          "equipment_name": null,
+          "category": null,
+          "limit": 50
+        },
+        "row_count": 5,
+        "records": [
+          {
+            "id": 1,
+            "equipment_name": "Conveyor Belt CV-01",
+            "issue_description": "Belt tracking drift toward drive side near tail pulley",
+            "category": "Mechanical",
+            "priority": "High",
+            "status": "Open",
+            "reported_date": "2026-12-10"
+          },
+          {
+            "id": 2,
+            "equipment_name": "Hydraulic Press HP-02",
+            "issue_description": "Minor hydraulic oil weep at main cylinder seal",
+            "category": "Hydraulics",
+            "priority": "High",
+            "status": "In Progress",
+            "reported_date": "2026-12-11"
+          },
+          {
+            "id": 4,
+            "equipment_name": "Exhaust Fan EF-03",
+            "issue_description": "Elevated bearing vibration detected during routine walkdown",
+            "category": "Mechanical",
+            "priority": "High",
+            "status": "Open",
+            "reported_date": "2026-12-12"
+          },
+          {
+            "id": 7,
+            "equipment_name": "Overhead Crane OC-02",
+            "issue_description": "Pendant control down-button requires firm press",
+            "category": "Electrical",
+            "priority": "High",
+            "status": "Open",
+            "reported_date": "2026-12-14"
+          },
+          {
+            "id": 11,
+            "equipment_name": "Palletizer Robot PR-01",
+            "issue_description": "Vacuum gripper cup wear causing occasional box slip",
+            "category": "Pneumatics",
+            "priority": "High",
+            "status": "In Progress",
+            "reported_date": "2026-12-16"
+          }
+        ]
+      }
+    }
+  ],
+  "discovered_tools": [
+    "query_maintenance_records",
+    "read_maintenance_file",
+    "calculate_downtime"
+  ]
+}
